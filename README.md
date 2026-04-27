@@ -2,11 +2,6 @@
 
 **Smart Knowledge Hub** is a Next-Gen Knowledge Platform designed to unify your team's collective brain. It transforms chaotic chats and scattered docs into a deeply structured, AI-powered continuity engine, specifically built for high-velocity teams.
 
-## 🌟 Demo & Interface
-
-![Smart Knowledge Hub Demo](./public/demo.webp)
-
-*(View the demo above to see the cinematic interface and glassmorphic design in action.)*
 
 ## ✨ Features
 
