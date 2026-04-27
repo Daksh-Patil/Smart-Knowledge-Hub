@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Smart Knowledge Hub
 
-## Getting Started
+**Smart Knowledge Hub** is a Next-Gen Knowledge Platform designed to unify your team's collective brain. It transforms chaotic chats and scattered docs into a deeply structured, AI-powered continuity engine, specifically built for high-velocity teams.
 
-First, run the development server:
+## 🌟 Demo & Interface
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+![Smart Knowledge Hub Demo](./public/demo.webp)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+*(View the demo above to see the cinematic interface and glassmorphic design in action.)*
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Cinematic UI/UX:** A stunning, modern, and dark-themed UI built with Tailwind CSS, featuring glassmorphism, subtle grid overlays, and interactive hover animations.
+- **Unified Dashboard:** A seamless single-page application experience with a responsive sidebar for quick access to essential features.
+- **Knowledge Base & Forums:** Dedicated areas to manage team knowledge bases, discussions, and technical forums.
+- **Workflow & Approvals:** Action-oriented tabs to quickly handle incoming requests and approvals.
+- **Profile Management:** Built-in UI for user roles and profile configurations.
 
-## Learn More
+## 🛠️ Technology Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Framework:** Next.js 16 (App Router)
+- **Library:** React 19
+- **Styling:** Tailwind CSS (with advanced CSS variables and custom utility classes)
+- **Language:** TypeScript
+- **Tooling:** ESLint, PostCSS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🚀 Getting Started
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Daksh-Patil/Smart-Knowledge-Hub.git
+   ```
 
-## Deploy on Vercel
+2. **Install dependencies:**
+   ```bash
+   cd Smart-Knowledge-Hub
+   npm install
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. **View the app:**
+   Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## 📂 Project Structure
+
+- `/src/app`: Contains the Next.js App Router pages and global layouts.
+- `/src/components`: Reusable UI components like `AppShell` and `Sidebar`.
+- `/public`: Static assets including demo media.
+
+---
+*This project is bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).*
