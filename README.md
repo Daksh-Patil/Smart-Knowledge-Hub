@@ -1,3 +1,5 @@
+<img src=".github/banner.svg" width="100%" alt="Smart Knowledge Hub">
+
 # Smart Knowledge Hub
 
 **Smart Knowledge Hub** is a Next-Gen Knowledge Platform designed to unify your team's collective brain. It transforms chaotic chats and scattered docs into a deeply structured, AI-powered continuity engine, specifically built for high-velocity teams.
